@@ -1,0 +1,10 @@
+{
+ "alphabet": 4,
+ "context": 4,
+ "c": [73, 125],
+ "lambda": [999, 1000],
+ "s": [197, 125],
+ "t": [4, 1],
+ "vector_file": "positive_vector.json",
+ "vector_sha256": "a51230330159d52467d848bc6c5c3eed2c88e7ef8c1ab27706a1890c1e794a40"
+}

@@ -1,0 +1,26 @@
+{
+ "bounds": {
+  "grid_points": "12 x 12"
+ },
+ "check": "certificate_mixed_stencil_independent",
+ "description": "Independent derivation and Bernstein check of the mixed stencil margin",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "all 81 Bernstein coefficients positive on the box": 16,
+  "bidegree": 1,
+  "cleared polynomial = stencil lower bound from the definitions": 144,
+  "coefficients checked": 1,
+  "least coefficient": 1
+ },
+ "status": "pass",
+ "total_instances": 163,
+ "values": {
+  "bidegree": [
+   8,
+   8
+  ],
+  "coefficients checked": 1296,
+  "least coefficient": "89018097/32768"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "bounds": {
+  "definition_cross_check_n_max": 40,
+  "empty_boxes_n_max": 10,
+  "mass_second_routine_pq_max": 600,
+  "p_max": 60,
+  "q_max": 400,
+  "reciprocity_n_a_max": 100,
+  "rectangles_n_max": 16
+ },
+ "check": "two_generators",
+ "description": "Two-generator identities on all coprime pairs in the stated ranges",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "16/7 (P_1, P_2, P_3)": 1,
+  "16/7 (u_1, u_2, u_3)": 1,
+  "16/7 (v_1, v_2, v_3)": 1,
+  "16/7 partial quotients": 1,
+  "M(7,16)": 1,
+  "P(n,s,c) closed form": 1170,
+  "Phi(13,r) for r = 1..12": 1,
+  "Phi(16,7)": 1,
+  "Phi(7,16)": 1,
+  "Phi(7,2) = Phi(7,4)": 1,
+  "cor:affine intercept": 13144,
+  "cor:cauchy M(p,q)^2 <= Phi(q,p) Phi(p,q)": 13144,
+  "cor:slope-intercept M(p,q) = sum c_i Phi(n_i, n_{i+1})": 13144,
+  "eq:complement": 13144,
+  "eq:insertion Phi = sum j lambda(j)": 490,
+  "eq:insertion sum lambda = binom(n,2)": 490,
+  "eq:mass-only": 13144,
+  "inverse of 2 modulo 7": 1,
+  "least Phi(21,r) over the units, and where it is attained": 1,
+  "lem:block first form": 14644,
+  "lem:block second form": 14644,
+  "lem:integrated": 13543,
+  "lem:integrated terminal case Phi(q,1) = binom(q+1,3)": 399,
+  "lem:rect": 80,
+  "lem:rect n Phi(n,a) = number of empty periodic boxes (counted one by one)": 32,
+  "mass from the gap runs = mass by a second routine from the definition (pq <= 600)": 1715,
+  "phi by definition = phi by insertion lambda = L_j R_j": 490,
+  "phi_{13,1}(h) = binom(14-h,2), h = 1..13": 1,
+  "phi_{13,5}(1..13)": 1,
+  "phi_{7,2}(1..7)": 1,
+  "phi_{7,4}(1..7)": 1,
+  "prop:sym Phi(p,r) = Phi(p,r*)": 489,
+  "prop:sym phi_{p,r} = phi_{p,-r}": 490,
+  "rem:link M(a,b) + M(b,2b-a) = 2 Phi(b,a) - binom(b,2)": 3043,
+  "splitting identity (extra check, not in the paper) first family": 298540,
+  "splitting identity (extra check, not in the paper) indices partition [1, N-1]": 6087,
+  "splitting identity (extra check, not in the paper) lambda_{N,a}(1) = an": 6087,
+  "splitting identity (extra check, not in the paper) second family": 298540,
+  "thm:closed-form M(p,q)": 14644,
+  "thm:closed-form Phi(p,q)": 13144,
+  "thm:closed-form Phi(q,p)": 13144,
+  "thm:closed-form every P_i >= 0": 13144,
+  "thm:closed-form with cor:affine: alpha = sum P_i u_i^2 / p": 1101,
+  "thm:closed-form with cor:affine: beta = sum (-1)^i P_i u_i n_i / p": 1101,
+  "thm:euclid-step": 13144,
+  "thm:reciprocity": 6087
+ },
+ "status": "pass",
+ "total_instances": 802217,
+ "values": {
+  "16/7 (P_1, P_2, P_3)": [
+   156,
+   34,
+   1
+  ],
+  "16/7 (u_1, u_2, u_3)": [
+   1,
+   2,
+   7
+  ],
+  "16/7 (v_1, v_2, v_3)": [
+   0,
+   1,
+   3
+  ],
+  "16/7 partial quotients": [
+   2,
+   3,
+   2
+  ],
+  "M(7,16)": 89,
+  "Phi(13,r) for r = 1..12": [
+   364,
+   239,
+   214,
+   214,
+   198,
+   239,
+   239,
+   198,
+   214,
+   214,
+   239,
+   364
+  ],
+  "Phi(16,7)": 341,
+  "Phi(7,16)": 43,
+  "Phi(7,2) = Phi(7,4)": [
+   43,
+   43
+  ],
+  "inverse of 2 modulo 7": 4,
+  "least Phi(21,r) over the units, and where it is attained": [
+   629,
+   [
+    8,
+    13
+   ]
+  ],
+  "pairs_with_mass_compared_by_the_second_routine": 1715,
+  "phi_{13,1}(h) = binom(14-h,2), h = 1..13": [
+   78,
+   66,
+   55,
+   45,
+   36,
+   28,
+   21,
+   15,
+   10,
+   6,
+   3,
+   1,
+   0
+  ],
+  "phi_{13,5}(1..13)": [
+   78,
+   38,
+   23,
+   17,
+   11,
+   9,
+   7,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "phi_{7,2}(1..7)": [
+   21,
+   11,
+   5,
+   3,
+   2,
+   1,
+   0
+  ],
+  "phi_{7,4}(1..7)": [
+   21,
+   9,
+   6,
+   4,
+   2,
+   1,
+   0
+  ],
+  "reciprocity_pairs": 6087,
+  "splitting_index_checks": 597080
+ }
+}

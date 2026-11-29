@@ -1,0 +1,42 @@
+{
+ "bounds": {
+  "alphabet": "1..4",
+  "context": "4 + 1 + 3 digits",
+  "rows": "all"
+ },
+ "check": "certificate_transfer_73_125",
+ "description": "Exact row-by-row verification of T h < (999/1000) h",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "alphabet size M": 1,
+  "beta = 197/125 + 4 * 73/125": 1,
+  "c": 1,
+  "context length n": 1,
+  "edges": 1,
+  "lambda": 1,
+  "row inequality (T h)_w < (999/1000) h_w": 65536,
+  "s": 1,
+  "states": 1,
+  "t": 1,
+  "vector SHA-256 matches the certificate": 1,
+  "vector entries are positive integers": 1,
+  "weight exponent in [-8, 8] (precondition of the exp bound)": 262144
+ },
+ "status": "pass",
+ "total_instances": 327691,
+ "values": {
+  "alphabet size M": 4,
+  "beta = 197/125 + 4 * 73/125": "489/125",
+  "c": "73/125",
+  "context length n": 4,
+  "edges": 262144,
+  "lambda": "999/1000",
+  "largest certified upper bound for a row ratio (exact rational)": "34312341789131720892069746560371865/34357667984122503539452992420839424",
+  "largest certified upper bound for a row ratio (first 10 decimals)": "0.9986807546",
+  "least integer gap": 10950945529482383116892207555655128,
+  "s": "197/125",
+  "states": 65536,
+  "t": "4"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "bounds": {
+  "boxes": "16 = 4 x 4",
+  "degree": "(8, 8)"
+ },
+ "check": "certificate_mixed_stencil",
+ "description": "Bernstein certificate for the mixed stencil margin 1/100 (thm:penalty)",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "81 coefficients per box": 16,
+  "Bernstein coefficient positive": 1296,
+  "degree of P in t and z": 1,
+  "least coefficient": 1,
+  "number of coefficients": 1
+ },
+ "status": "pass",
+ "total_instances": 1315,
+ "values": {
+  "degree of P in t and z": [
+   8,
+   8
+  ],
+  "least coefficient": "89018097/32768",
+  "least coefficient per box": [
+   {
+    "box": [
+     "0",
+     "1/8",
+     "0",
+     "1/4"
+    ],
+    "least coefficient": "509614610535/16384"
+   },
+   {
+    "box": [
+     "0",
+     "1/8",
+     "1/4",
+     "1/2"
+    ],
+    "least coefficient": "1072211766336215505/17179869184"
+   },
+   {
+    "box": [
+     "0",
+     "1/8",
+     "1/2",
+     "3/4"
+    ],
+    "least coefficient": "1050214337235/8192"
+   },
+   {
+    "box": [
+     "0",
+     "1/8",
+     "3/4",
+     "1"
+    ],
+    "least coefficient": "4611934958763439125/17179869184"
+   },
+   {
+    "box": [
+     "1/8",
+     "1/4",
+     "0",
+     "1/4"
+    ],
+    "least coefficient": "5088234375/256"
+   },
+   {
+    "box": [
+     "1/8",
+     "1/4",
+     "1/4",
+     "1/2"
+    ],
+    "least coefficient": "3949499136080925/134217728"
+   },
+   {
+    "box": [
+     "1/8",
+     "1/4",
+     "1/2",
+     "3/4"
+    ],
+    "least coefficient": "3621914899155/65536"
+   },
+   {
+    "box": [
+     "1/8",
+     "1/4",
+     "3/4",
+     "1"
+    ],
+    "least coefficient": "17667493145837325/134217728"
+   },
+   {
+    "box": [
+     "1/4",
+     "3/8",
+     "0",
+     "1/4"
+    ],
+    "least coefficient": "222279998750184375/17179869184"
+   },
+   {
+    "box": [
+     "1/4",
+     "3/8",
+     "1/4",
+     "1/2"
+    ],
+    "least coefficient": "342466414908377275/30064771072"
+   },
+   {
+    "box": [
+     "1/4",
+     "3/8",
+     "1/2",
+     "3/4"
+    ],
+    "least coefficient": "57355648312275/4194304"
+   },
+   {
+    "box": [
+     "1/4",
+     "3/8",
+     "3/4",
+     "1"
+    ],
+    "least coefficient": "820281995938708875/17179869184"
+   },
+   {
+    "box": [
+     "3/8",
+     "1/2",
+     "0",
+     "1/4"
+    ],
+    "least coefficient": "49222196636686161/4697620480"
+   },
+   {
+    "box": [
+     "3/8",
+     "1/2",
+     "1/4",
+     "1/2"
+    ],
+    "least coefficient": "171183375/128"
+   },
+   {
+    "box": [
+     "3/8",
+     "1/2",
+     "1/2",
+     "3/4"
+    ],
+    "least coefficient": "89018097/32768"
+   },
+   {
+    "box": [
+     "3/8",
+     "1/2",
+     "3/4",
+     "1"
+    ],
+    "least coefficient": "2941385581035/262144"
+   }
+  ],
+  "number of coefficients": 1296
+ }
+}

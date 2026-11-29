@@ -1,0 +1,89 @@
+{
+ "bounds": {
+  "all_reduced_pairs_p_max": 300,
+  "deterministic_large_pairs": 2000,
+  "pq_range_p_max": 600
+ },
+ "check": "extremes",
+ "description": "Maximum, harmonic bound, digit-sum comparison, minimizer restrictions",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "F_n = F_{Sigma(F_n,F_{n-1})+1}": 27,
+  "Fibonacci bound < 59/25": 1,
+  "Fibonacci bound sum_{j=2}^{20} 1/F_j + 2/F_21 + 2/F_22": 1,
+  "K/6 < K/12 + 59/50 exactly when K <= 14": 59,
+  "Phi = sum_i C_i (record decomposition)": 29397,
+  "Phi = sum_k k A_k B_k": 27397,
+  "block bound u^2 P / p^2 - a/6 <= a(5a+11)/(12(a+1)^2) <= 121/288": 155532,
+  "block bound u^2 P / p^2 - a/6 >= -a/(12(a+1)) - 1/(2 n_i)": 155532,
+  "digits of the chain (p, r) are the canonical continued fraction of r/p": 29397,
+  "eq:length tau^K <= p": 29397,
+  "max over a >= 1 of a(5a+11)/(12(a+1)^2) is 121/288 at a = 11": 1,
+  "n_{i-1} u_i + n_i u_{i-1} = p": 155532,
+  "p <= F_{Sigma(p,r)+1}": 27397,
+  "prop:minimizers S <= 1 + floor((8H - 2p)/p^2)": 29397,
+  "prop:minimizers every digit < 6H/p^2 + 4": 29397,
+  "prop:minimizers first and last digit < 6H/p^2 + 2": 29397,
+  "prop:minimizers min(r, p-r, r*, p-r*) > p/(6H/p^2 + 3)": 29397,
+  "prop:order lower p^2 (S-1)/8 + p/4": 29397,
+  "prop:order upper p^2 (S/2 - 3/4) - p/4 + 1/2": 29397,
+  "record block -p^2/6 <= C_i - a_i p^2/6 <= 7 p^2/12": 155532,
+  "rem:pq-range every (p, r) attaining the largest ratio": 1,
+  "rem:pq-range largest ratio in [0.14087, 0.14088)": 1,
+  "rem:pq-range least ratio and every (p, r) attaining it": 1,
+  "s(8,65), s(18,65), Phi(65,8), Phi(65,18)": 1,
+  "sum 1/n_i <= stated Fibonacci bound": 29397,
+  "thm:extremes alpha <= (p^2-1)/6": 29397,
+  "thm:extremes equality iff r = +-1": 29397,
+  "thm:extremes lower bound p^2 (H_p - 1)/2": 27397,
+  "thm:extremes upper bound binom(p+1,3)": 29397,
+  "thm:pq lower bound -K p^2/6": 29397,
+  "thm:pq refined lower bound -p^2 (K/12 + 59/50)": 29397,
+  "thm:pq upper bound 121/288 K p^2": 29397
+ },
+ "status": "pass",
+ "total_instances": 1174764,
+ "values": {
+  "Fibonacci bound sum_{j=2}^{20} 1/F_j + 2/F_21 + 2/F_22": "21724319459128235137204000223387/9205445844772861394529630892080",
+  "reduced_pairs_checked": 27397,
+  "rem:pq-range every (p, r) attaining the largest ratio": [
+   [
+    592,
+    81
+   ],
+   [
+    592,
+    95
+   ]
+  ],
+  "rem:pq-range largest ratio and every (p, r) attaining it": [
+   "9257/65712",
+   [
+    [
+     592,
+     81
+    ],
+    [
+     592,
+     95
+    ]
+   ]
+  ],
+  "rem:pq-range least ratio and every (p, r) attaining it": [
+   "-1/12",
+   [
+    [
+     2,
+     1
+    ]
+   ]
+  ],
+  "s(8,65), s(18,65), Phi(65,8), Phi(65,18)": [
+   "0",
+   "0",
+   12048,
+   8875
+  ]
+ }
+}

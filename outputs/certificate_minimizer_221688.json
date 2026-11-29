@@ -1,0 +1,107 @@
+{
+ "bounds": {
+  "p": 221688
+ },
+ "check": "certificate_minimizer_221688",
+ "description": "Verifier for prop:counterexample (p = 221688)",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "65003/221688 continued fraction": 1,
+  "84859/221688 continued fraction": 1,
+  "Euler totient of 221688": 1,
+  "Phi at each S minimizer": 1,
+  "Phi by grouped action (prop:action) = table (thm:closed-form)": 73872,
+  "Phi by the insertion identity = table (sample)": 128,
+  "Phi minimizers": 1,
+  "Phi(221688, 65003) from the definition": 1,
+  "Phi(221688, 84859) from the definition": 1,
+  "S minimizers": 1,
+  "definition check on small cases": 1,
+  "digit sum = stage count + 2 = table": 73872,
+  "digit sums of the Phi minimizers": 1,
+  "m(221688)": 1,
+  "m(p)/(p^2 log p) < C_g at p = 221688": 1,
+  "m(p)/(p^2 log p) at p = 221688, 4 decimals (lower, upper)": 1,
+  "number of units = Euler totient of p": 1,
+  "s(221688)": 1,
+  "table header": 1,
+  "table lists every unit once, in order": 1,
+  "the two minimizer sets are disjoint": 1
+ },
+ "status": "pass",
+ "total_instances": 147890,
+ "values": {
+  "65003/221688 continued fraction": [
+   3,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "84859/221688 continued fraction": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   4,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "Euler totient of 221688": 73872,
+  "Phi at each S minimizer": [
+   327143115683
+  ],
+  "Phi minimizers": [
+   65003,
+   91645,
+   130043,
+   156685
+  ],
+  "Phi(221688, 65003) from the definition": 326994450836,
+  "Phi(221688, 84859) from the definition": 327143115683,
+  "S minimizers": [
+   84859,
+   84883,
+   136805,
+   136829
+  ],
+  "difference (not stated in the paper)": 148664847,
+  "digit sums of the Phi minimizers": [
+   29
+  ],
+  "insertion-identity sample size": 128,
+  "m(221688)": 326994450836,
+  "m(p)/(p^2 log p) at p = 221688, 4 decimals (lower, upper)": [
+   "0.5405",
+   "0.5405"
+  ],
+  "number of units = Euler totient of p": 73872,
+  "s(221688)": 28,
+  "table_sha256": "09892cd897bc67d23b86c27e407e52b46042dd912a955d8fccd1b919b5ae94a4",
+  "the two minimizer sets are disjoint": []
+ }
+}

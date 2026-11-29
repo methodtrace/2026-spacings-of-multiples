@@ -1,0 +1,58 @@
+{
+ "bounds": {
+  "p_less_than": 200,
+  "word_count_excess_max": 7,
+  "word_count_length_max": 5
+ },
+ "check": "sparse",
+ "description": "No-flip penalty inequality and penalty inequality on all reduced pairs p < bound",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "D = (4/5) C_g log 2 - 1/40 < 277/1000": 1,
+  "E < 281/4 forces E <= 70": 1,
+  "N_0 = E - 1 (prop:action)": 12150,
+  "eps_0 = 1/10800000 and 1/1080000 = (1/3)(1/360000)": 1,
+  "equality at p = 2": 1,
+  "first and last digit of p/r are at least 2 when r < p/2": 11756,
+  "one-digit word: r = 1 and E = p - 1": 394,
+  "rem:scale: (1 - theta) * 900000 log 10 < D_1 log(32 e)": 1,
+  "rem:scale: 398 log tau > 83 log 10": 1,
+  "rem:scale: explicit count 70 + sum binom(k+68,68) >= X for all X <= 10^83": 1,
+  "rem:scale: multi-defect word with 11 interior 2s is below 0": 1,
+  "rem:scale: multi-defect word with 11 interior 2s: Phi/p^2 - C_g log p, 5 decimals": 1,
+  "rem:scale: multi-defect words: increment per further interior 2, 5 decimals (min, max)": 1,
+  "rem:scale: one-defect word k = 40: Phi/p^2 - C_g log p, 6 decimals (lower, upper)": 1,
+  "sparse inequality, strict for p >= 3": 12150,
+  "sum_{k=2}^{L} binom(k+68, 68) = binom(L+69, 69) - 70": 199,
+  "thm:penalty inequality (consistency)": 12150,
+  "words of length k, first and last digit >= 2, excess <= e: binom(k+e-2, e-2)": 24
+ },
+ "status": "pass",
+ "total_instances": 48834,
+ "values": {
+  "least residual of the penalty inequality (lower bound, 10 decimals), p, r": [
+   "0.0270704514",
+   5,
+   2
+  ],
+  "least residual of the sparse inequality (lower bound, 10 decimals), p, r": [
+   "0.0064909006",
+   5,
+   2
+  ],
+  "pairs_checked": 12151,
+  "rem:scale: multi-defect word with 11 interior 2s: Phi/p^2 - C_g log p, 5 decimals": [
+   "-0.00164",
+   "-0.00164"
+  ],
+  "rem:scale: multi-defect words: increment per further interior 2, 5 decimals (min, max)": [
+   "0.02188",
+   "0.02188"
+  ],
+  "rem:scale: one-defect word k = 40: Phi/p^2 - C_g log p, 6 decimals (lower, upper)": [
+   "-0.220444",
+   "-0.220444"
+  ]
+ }
+}

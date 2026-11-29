@@ -1,0 +1,263 @@
+{
+ "bounds": {
+  "action_identity_p_max": 100,
+  "fibonacci_index_max": 90,
+  "golden_inequality_p_max": 3000,
+  "local_lemmas_p_max": 200
+ },
+ "check": "golden",
+ "description": "Action identity, local lemmas, golden-ratio inequality, Fibonacci limit, appendix constants",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "(4 - s)(30 s^2 + 76 s - 296) identity": 1,
+  "(5/6 + 121/288)/log tau about 2.605 (bounds)": 1,
+  "(8,5) costs Gamma": 1,
+  "(8,5) states": 1,
+  "(8,5) steps (A, B, U, V)": 1,
+  "(8,5) terminal counts, sum of costs, boundary term, Phi(8,5)": 1,
+  "(D^{-1} U_1 D) U_1^{-2} = S_1 = [[0,-1],[1,0]]": 1,
+  "(sqrt 40 - 4)/3 < 0.7889 (40 < (3 * 0.7889 + 4)^2)": 1,
+  "1/8 - C_g log 2 > -0.2522 (lower end for c_F)": 1,
+  "1/log tau < 25/12 since log tau > 0.4812 > 12/25": 1,
+  "11/9 - kappa * 11/5 = 11341/450000 > 1/40": 1,
+  "13/20 + 31/96 < 39/40": 1,
+  "2 * 0.7889 - 0.001 - 197/125 = 1/1250": 1,
+  "2.236067^2 < 5 < 2.236068^2": 1,
+  "250 * (1/200000) * 7 = 7/800": 1,
+  "250 * (1/750) * 39/20 = 13/20": 1,
+  "4 * 73/125 - 489/125 = -197/125 and 197/125 + 4*73/125 = 489/125": 1,
+  "5/(16 tau) < 1/5": 1,
+  "7/800 + 25/(12*999) < 1/90": 1,
+  "9690949/3 - (2/3)(10978105/3) = 7116637/9": 1,
+  "C_g < 5.236068/(20 * 0.4812) < kappa = 5441/10000": 1,
+  "C_g < 5.236068/9.624 < kappa - 1/30000 (5236068*30000 < 16322*9624000)": 1,
+  "C_g interval inside (1/2, 0.5441)": 1,
+  "C_g to 10 decimals (paper: 0.5440502191...)": 1,
+  "D < (4/5) kappa (1733/2500) - 1/40 = 8648003/31250000 < 277/1000": 1,
+  "D^{-1} D = I": 1,
+  "D^{-1} E = U_1 = [[1,1],[0,1]]": 1,
+  "E < 250 eps log p + 250 D + 1 and 250 (277/1000) + 1 = 281/4": 1,
+  "F_k >= tau^(k-2) (as F_k >= tau_upper^(k-2))": 79,
+  "Fibonacci Lipschitz bound: |sum Gamma - (n-3) tau^2/10| <= 5/(16 tau)": 37,
+  "Fibonacci path states x_j = F_{n-j-1}/F_{n-j-2}, y_j = F_{j+3}/F_{j+2}": 37,
+  "Fibonacci path: every step but the last is a flip": 37,
+  "Fibonacci ratios lie in [3/2, 2]": 37,
+  "Fibonacci terminal counts: U_* V_* = r(p - r) = F_{n-1} F_{n-2}": 37,
+  "Gamma(17/10, 17/10)": 1,
+  "Gamma/Lambda at (17/10, 17/10) lies in (0.5422, 0.5423) and below C_g": 1,
+  "NN boundary derivative numerator": 1,
+  "NN diagonal derivative numerator": 1,
+  "NN stencil logarithms combine to log(f_N(x) f_N(y))": 20,
+  "NN stencil rational part (5(x^2+y^2)+4)/(4(x+y-1)^2)": 20,
+  "P_1(2+v)": 1,
+  "P_2 at z = 5/3 + v": 1,
+  "P_d(2+v)": 1,
+  "Phi(F_n,F_{n-1})/F_n^2 - C_g log F_n converges (successive change < 10^-6)": 61,
+  "Phi(F_n,F_{n-1})/F_n^2 - C_g log F_n lies in [1/8 - C_g log 2, 1/2]": 81,
+  "S_1 U_1^d = [[0,-1],[1,d]]": 6,
+  "S_NN(2,2) rational part 11/9 and logarithm argument 81 (so C_g log 9)": 1,
+  "Theta(x)Theta(y) = (4t+2s+1)(t+s+1)^2/t^2": 36,
+  "c_F from the series, 9 decimals (lower, upper)": 1,
+  "c_F series tail (k > 80) at most (5/32) sum tau^(2-2k) < 2^-100": 1,
+  "c_F upper bound -3 tau^2/10 + C_g log sqrt5 + (1 - 2 tau^-3)/4 + 5/(16 tau) < -0.022": 1,
+  "d Gamma/dx numerator range on [3/2,2]^2": 1,
+  "denominator 2(x+y-1)^3 >= 16 on [3/2,2]^2": 1,
+  "discriminant of the quadratic part": 1,
+  "eight boundary positions contribute at most 8 * 4 * 15/16 = 30": 1,
+  "eq:cocycle Phi/p^2 = sum g(a_i, xi_i, u_i) - (p+r+v-1)/(4p)": 6086,
+  "eq:cocycle sum log(a_i + u_i) = log p (product form)": 6086,
+  "expansion has denominator p": 6086,
+  "f(1) = 25/36": 1,
+  "f(2) = 73/180": 1,
+  "f(u) = (1/u + 1/(u+1) + 8/(2u+1))/6": 59,
+  "f(u) = 2w + 2w^3/(3(1-w^2)), w = 1/(2u+1)": 59,
+  "f(u) > log(1 + 1/u)": 59,
+  "f_N(x) f_N(y) in s, t": 20,
+  "g(a,0,0) = (a+1)(2a+1)/(12a) <= 15/16 for a in 1..4": 1,
+  "lem:discharge sum rho >= (1/3) sum of nonnegative rho": 6116,
+  "lem:noflip rho > 1/360000 at no-flip states": 105468,
+  "lem:outside Gamma >= kappa (f(x)+f(y))/2 at states with max >= 2": 117276,
+  "lem:outside P_1 is the cleared x = 1 boundary inequality": 1,
+  "lem:outside P_2 is the cleared x = 2 boundary inequality": 1,
+  "lem:outside P_d is the cleared diagonal inequality (factor 2)": 1,
+  "lem:outside quintic N'D - ND' coefficients": 1,
+  "lem:outside ratio Gamma/((f(x)+f(y))/2) = R_s(t)": 24,
+  "lem:stencil logarithms combine to log(Theta(x) Theta(y))": 36,
+  "lem:stencil rational part (t^2 - 10t + 3s^2 + 1)/(2(s-1)^2)": 36,
+  "lem:stencil three-point sum >= 0 at interior flip-flip steps": 6626,
+  "log 2 <= 2(a + a^3/3 + a^5/5) + 2a^7/(7(1-a^2)) < 1733/2500, a = 1/3": 1,
+  "log 3 < 2(1/2 + 1/24) + 2(1/2)^5/(5 * 3/4) = 11/10": 1,
+  "log tau > 2(a + a^3/3 + a^5/5 + a^7/7) > 0.4812, a = 1236067/5236067": 1,
+  "log(13/8) <= 2a + 2a^3/(3(1-a^2)) < 1/2, a = 5/21 (so C_g > 1/2)": 1,
+  "log(3/2) = 2 artanh(1/5) > 2/5 and 3 + sqrt 5 < 6, so C_g < 6/(20 * 2/5) = 3/4 < 4/5": 1,
+  "log(7/6) = 2 artanh(1/13) < 31/200": 1,
+  "m(F_n) = Phi(F_n, F_{n-1})": 26,
+  "negative residual has flip neighbours on both sides": 548,
+  "negative residual only inside (1,2)^2": 548,
+  "partial sum sum_{j<=4} 4^j/j! = 103/3 > 31": 1,
+  "prop:action E - 1 no-flips": 1522,
+  "prop:action Phi(p,r)/p^2 = sum Gamma + boundary": 3043,
+  "prop:action S - 2 steps": 1522,
+  "prop:action boundary in [1/8 + 1/(4p), 1/4 - 1/(4p) + 1/(2p^2)]": 3043,
+  "prop:action reversed path is the path of U_* or V_*": 3043,
+  "prop:action sum Lambda = log(p/2)": 3043,
+  "rem:scale: m(2) < C_g 4 log 2": 1,
+  "rem:scale: m(506)/(506^2 log 506) < C_g + 1/750": 1,
+  "rem:scale: m(506)/(506^2 log 506), 5 decimals": 1,
+  "rem:scale: m(p) > C_g p^2 log p or m(p) < C_g p^2 log p is decided": 2997,
+  "rem:scale: the p <= bound with m(p) > C_g p^2 log p": 1,
+  "rho = +- r^{-1} mod p": 3042,
+  "rho(17/10, 17/10) < 0": 1,
+  "sqrt 5 < 9/4 and tau < 13/8": 1,
+  "sum_{j<=11} 7^j/j! > 1000 (log 1000 < 7)": 1,
+  "sum_{j<=9} (39/20)^j/j! > 7 (log 7 < 39/20)": 1,
+  "tau > (1 + 2.236067)/2 and that point maps to a": 1,
+  "thm:golden equality at p = 2": 1,
+  "thm:golden m(p) >= C_g p^2 log(p/2) + p^2/8 + p/4 (strict for p >= 3)": 2998,
+  "u(1+u) <= 3/4 < 2 C_g for u <= 1/2": 1
+ },
+ "status": "pass",
+ "total_instances": 279968,
+ "values": {
+  "(8,5) costs Gamma": [
+   "61/256",
+   "9/32",
+   "61/256"
+  ],
+  "(8,5) states": [
+   [
+    "5/3",
+    "2"
+   ],
+   [
+    "3/2",
+    "3/2"
+   ],
+   [
+    "2",
+    "5/3"
+   ]
+  ],
+  "(8,5) steps (A, B, U, V)": [
+   [
+    5,
+    3,
+    1,
+    1
+   ],
+   [
+    3,
+    2,
+    1,
+    2
+   ],
+   [
+    2,
+    1,
+    2,
+    3
+   ]
+  ],
+  "(8,5) terminal counts, sum of costs, boundary term, Phi(8,5)": [
+   [
+    5,
+    3
+   ],
+   "97/128",
+   "21/128",
+   59
+  ],
+  "C_g lower bound (12 decimals)": "0.544050219136",
+  "Fibonacci limit data": [
+   {
+    "F_n": 55,
+    "Phi(F_n,F_{n-1})": 5876,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2377111588",
+    "n": 10,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.4847311788"
+   },
+   {
+    "F_n": 6765,
+    "Phi(F_n,F_{n-1})": 208505147,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2422870670",
+    "n": 20,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5165785274"
+   },
+   {
+    "F_n": 832040,
+    "Phi(F_n,F_{n-1})": 4966472212103,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423237313",
+    "n": 30,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5262736488"
+   },
+   {
+    "F_n": 102334155,
+    "Phi(F_n,F_{n-1})": 102544604796794344,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240293",
+    "n": 40,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5309116775"
+   },
+   {
+    "F_n": 12586269025,
+    "Phi(F_n,F_{n-1})": 1965925905642482873880,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240317",
+    "n": 50,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5336303119"
+   },
+   {
+    "F_n": 1548008755920,
+    "Phi(F_n,F_{n-1})": 36012237334748201970759966,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240318",
+    "n": 60,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5354167535"
+   },
+   {
+    "F_n": 190392490709135,
+    "Phi(F_n,F_{n-1})": 639659012607724500985578989832,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240318",
+    "n": 70,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5366802912"
+   },
+   {
+    "F_n": 23416728348467685,
+    "Phi(F_n,F_{n-1})": 11111702888947123505344174820477513,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240318",
+    "n": 80,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5376212004"
+   },
+   {
+    "F_n": 2880067194370816120,
+    "Phi(F_n,F_{n-1})": 189802763277414693331083273440297916709,
+    "Phi/F_n^2 - C_g log F_n (10 decimals, lower)": "-0.2423240318",
+    "n": 90,
+    "ratio Phi/(F_n^2 log F_n) (10 decimals, lower)": "0.5383490601"
+   }
+  ],
+  "Gamma(17/10, 17/10)": "289/1152",
+  "action_identity_pairs": 3043,
+  "c_F from the series, 9 decimals (lower, upper)": [
+   "-0.242324032",
+   "-0.242324031"
+  ],
+  "c_F upper bound (10 decimals, rounded down)": "-0.0225010395",
+  "cocycle representations checked": 6086,
+  "d Gamma/dx numerator range on [3/2,2]^2": [
+   "-5/2",
+   "-5/4"
+  ],
+  "golden inequality least margin m(p)/p^2 - RHS/p^2 (lower bound, 10 decimals) and its p": [
+   "0.0064918265",
+   5
+  ],
+  "golden inequality pairs (all units, p <= bound)": 2736187,
+  "m(F_n) = Phi(F_n, F_{n-1}) checked for 3 <= n <=": 28,
+  "minimum no-flip residual lower bound (10 decimals)": "0.0001303559",
+  "negative_residual_states": 548,
+  "rem:scale: m(506)/(506^2 log 506), 5 decimals": "0.54531",
+  "rem:scale: the p <= bound with m(p) > C_g p^2 log p": [
+   506
+  ],
+  "states_checked_for_local_lemmas": 123902
+ }
+}

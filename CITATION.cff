@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+type: software
+version: 1.0.0
+message: "If you use this code or data, please cite the paper it accompanies. Code: Apache-2.0; computed outputs and certificate data: CC-BY-4.0."
+title: "The golden ratio and the spacings of multiples modulo p: computational artifact"
+authors:
+  - family-names: Chaudhary
+    given-names: Prashant
+    orcid: "https://orcid.org/0009-0001-1980-109X"
+  - family-names: Khandelwal
+    given-names: Kapil
+    orcid: "https://orcid.org/0000-0002-5748-6019"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/methodtrace/2026-spacings-of-multiples"
+doi: "10.5281/zenodo.23194312"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23194312"
+    description: "This version (1.0.0) of this artifact"
+  - type: doi
+    value: "10.5281/zenodo.23194311"
+    description: "All versions of this artifact"
+keywords:
+  - three-distance theorem
+  - sums of partial quotients
+  - continued fractions
+  - golden ratio
+  - numerical semigroup
+  - mass of a numerical semigroup
+  - Euclid's algorithm
+  - reciprocity
+  - computer-assisted proof
+preferred-citation:
+  type: article
+  title: "The golden ratio and the spacings of multiples modulo p"
+  authors:
+    - family-names: Chaudhary
+      given-names: Prashant
+    - family-names: Khandelwal
+      given-names: Kapil
+  year: 2026

@@ -1,0 +1,35 @@
+{
+ "bounds": {
+  "rows": "first, last, middle and every 409th state"
+ },
+ "check": "certificate_transfer_73_125_audit",
+ "description": "Independent audit of the transfer certificate",
+ "failure_count": 0,
+ "failures": [],
+ "passed_instances": {
+  "alphabet size M": 1,
+  "beta = 197/125 + 4 * 73/125": 1,
+  "c": 1,
+  "context length n": 1,
+  "direct block cost = closed form g": 652,
+  "exact exp bound <= fixed-point exp bound": 129,
+  "lambda": 1,
+  "reversed tail endpoint by matrices = verifier tail": 256,
+  "row inequality with independent bounds": 163,
+  "s": 1,
+  "t": 1,
+  "tail endpoint by matrices = verifier tail": 256
+ },
+ "status": "pass",
+ "total_instances": 1463,
+ "values": {
+  "alphabet size M": 4,
+  "beta = 197/125 + 4 * 73/125": "489/125",
+  "c": "73/125",
+  "context length n": 4,
+  "lambda": "999/1000",
+  "rows re-proved independently": 163,
+  "s": "197/125",
+  "t": "4"
+ }
+}

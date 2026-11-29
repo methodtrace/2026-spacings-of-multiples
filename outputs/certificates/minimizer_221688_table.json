@@ -1,0 +1,29 @@
+{
+ "Phi at the S minimizers": [
+  327143115683
+ ],
+ "Phi minimizers": [
+  65003,
+  91645,
+  130043,
+  156685
+ ],
+ "S minimizers": [
+  84859,
+  84883,
+  136805,
+  136829
+ ],
+ "difference": 148664847,
+ "digit sums of the Phi minimizers": [
+  29
+ ],
+ "least Phi at digit sum s(p)": 327143115683,
+ "m(p)": 326994450836,
+ "method": "quadratic form along Euclid's algorithm (thm:closed-form), every unit",
+ "p": 221688,
+ "s(p)": 28,
+ "table": "certificates/minimizer_221688_units.csv",
+ "table_sha256": "09892cd897bc67d23b86c27e407e52b46042dd912a955d8fccd1b919b5ae94a4",
+ "units": 73872
+}
