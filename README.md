@@ -3,12 +3,14 @@
 Code and data for the paper
 
 > Prashant Chaudhary and Kapil Khandelwal, *The golden ratio and the spacings of
-> multiples modulo p*, 2026.
+> multiples modulo p*, arXiv:2611.40197 [math.NT], 2026. https://arxiv.org/abs/2611.40197
 
 ## Identifiers
 
 - Cite this version (1.0.0): https://doi.org/10.5281/zenodo.23194312
 - All versions: https://doi.org/10.5281/zenodo.23194311
+- Preprint: arXiv:2611.40197, https://doi.org/10.48550/arXiv.2611.40197
+- Published version: not yet accepted
 - Repository: https://github.com/methodtrace/2026-spacings-of-multiples, tag `v1.0.0`
 
 The repository recomputes every computational statement made or relied on in the paper: the

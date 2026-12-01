@@ -13,6 +13,7 @@ authors:
 license:
   - Apache-2.0
   - CC-BY-4.0
+date-released: "2026-11-29"
 repository-code: "https://github.com/methodtrace/2026-spacings-of-multiples"
 doi: "10.5281/zenodo.23194312"
 identifiers:
@@ -22,6 +23,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23194311"
     description: "All versions of this artifact"
+  - type: doi
+    value: "10.48550/arXiv.2611.40197"
+    description: "arXiv preprint of the associated manuscript"
 keywords:
   - three-distance theorem
   - sums of partial quotients
@@ -41,3 +45,5 @@ preferred-citation:
     - family-names: Khandelwal
       given-names: Kapil
   year: 2026
+  doi: "10.48550/arXiv.2611.40197"
+  url: "https://arxiv.org/abs/2611.40197"
