@@ -37,8 +37,7 @@ for example `python3 checks/check_golden.py --quick`; each writes one JSON summa
 and exits with a nonzero status on any failure.
 
 The checks and the three certificate chains run in parallel, one process each. Observed runtimes:
-see `COMPUTATIONS.md`. The outputs are identical under Python 3.11, 3.12, 3.13 and 3.15, and the quick suite's under 3.9; a continuous-integration workflow (`.github/workflows/quick.yml`) runs the
-quick suite on Linux and macOS and compares it with `expected/MANIFEST-quick.sha256`.
+see `COMPUTATIONS.md`. The outputs are identical under Python 3.11, 3.12, 3.13 and 3.15, and the quick suite's under 3.9.
 
 ## Running on a particular machine
 
